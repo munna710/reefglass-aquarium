@@ -28,6 +28,7 @@ Looking for more? See the [help wanted queue](https://github.com/opethlike/reefg
 - **Locally offline**, download and extract the source, then open `Aquarium/index.html`. Select **Add animals**, search for a species, and add it to your reef. The browser preview runs locally and needs no account or API key. The browser preview saves your tank in that browser's own storage for the current profile, not in the Mac app's `tank.json`, so the two saves are separate. It may not persist in private browsing or after you clear site data.
 - **On a Mac**, build the desktop app with `./build.sh`, then run `open Reefglass.app`. This requires Xcode or its command-line tools and macOS 13 or later.
 - **On iPhone or Apple TV**, open `Reefglass.xcodeproj` in Xcode and choose the iPhone or TV scheme and a simulator. [Device and remote controls](#run-on-iphone-or-apple-tv)
+- **Back up your reef (browser):** In **My Reef**, select **Add animals**, then **Export JSON** to download a copy of your tank. To restore it or move it to another browser or profile, open Reefglass there, select **Add animals**, then **Import JSON**, and choose the downloaded file. Importing replaces the current reef without asking for confirmation, so export that reef first if you want to keep it.
 
 ## Contribute
 
